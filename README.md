@@ -1,4 +1,4 @@
-# Economic Simulation: Multi-Agent Wealth Model
+# Simple Economic Simulator
 
 A Python simulation of a simplified economy.
 
